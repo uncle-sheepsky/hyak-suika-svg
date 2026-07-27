@@ -1,0 +1,16 @@
+CC0 1.0 Universal (CC0 1.0) Public Domain Dedication
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+To the extent possible under law, the author(s) have dedicated all copyright
+and related and neighboring rights to the following files to the public domain
+worldwide:
+
+  README.md, NOTICE.md, demo-engine/*, svg2fruit.py, preview.html,
+  fruit_vec.json, svg/own_*.svg
+
+This work is published from the Republic of Korea.
+
+EXCEPTION — svg/noto_*.svg
+  These files come from the Noto Emoji project (googlefonts/noto-emoji) and are
+  licensed under the Apache License, Version 2.0. They are NOT covered by the
+  CC0 dedication above. See NOTICE.md.
